@@ -1,7 +1,8 @@
 export const heroData = {
-  title: "Hey, I'm Jose Luis",
-  subtitle: "Junior Software Engineer & Cybersecurity Researcher",
-  description:"Experienced in <em>web application development</em> and <em>cybersecurity</em>, focussing on creating secure and efficient software solutions.",
+  title: "Hey, I'm Jhex",
+  subtitle: "Junior Cybersecurity Engineer · AppSec · Pentesting · DevSecOps",
+  description:
+    "Computer Engineering graduate and current <em>Master's student in Cybersecurity</em>. I build secure web applications, automate infrastructure with <em>Docker and CI/CD</em>, and assess risk using <em>CVSS v4.0</em>.",
 
   isAvailable: true, // Change this to false if you want to show the "Busy" status instead of "Open to Work"
 
@@ -30,6 +31,11 @@ export const heroData = {
       label: "CV",
       href: "/files/Jose Luis Venega Sánchez.pdf",
       icon: "Download",
+    },
+    {
+      label: "Labs completed",
+      href: "/blog",
+      icon: "Terminal",
     },
   ],
   socialLinks: [

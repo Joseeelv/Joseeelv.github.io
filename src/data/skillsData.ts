@@ -9,12 +9,12 @@ export const skillsData = {
     },
     {
       field: "Cybersecurity",
-      items: ["Penetration Testing", "Vulnerability Assessment", "Network Security", "Burp Suite", "OWASP", "Metasploit", "Nmap", "CEP security", "CVSS v4.0"],
+      items: ["Penetration Testing", "Vulnerability Analysis", "CVSS v4.0", "Network Security", "Burp Suite", "OWASP", "Metasploit", "Nmap", "CEP security"],
       fieldIcon: "/images/skillsIcons/cybersecurity-two-tone-svgrepo-com.svg"
     },
     {
       field: "Web Development",
-      items: ["React", "Astro", "Next.js", "Node.js", "NestJS", "Tailwind CSS", "Laravel"],
+      items: ["React", "Astro", "Next.js", "TypeScript", "Node.js", "NestJS", "PHP", "Laravel", "Tailwind CSS"],
       fieldIcon: "/images/skillsIcons/application-coding-web-code-write-svgrepo-com.svg"
     },
     {
@@ -24,8 +24,13 @@ export const skillsData = {
     },
     {
       field: "DevOps & Tools",
-      items: ["Docker", "Kubernetes", "Git", "Azure"],
+      items: ["Docker", "Kubernetes", "Git", "CI/CD"],
       fieldIcon: "/images/skillsIcons/dev-ops-solid-svgrepo-com.svg"
+    },
+    {
+      field: "Languages",
+      items: ["Spanish (Native)", "English (C1)"],
+      fieldIcon: ""
     }
   ],
 }
