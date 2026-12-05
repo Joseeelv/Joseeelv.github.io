@@ -144,6 +144,13 @@ export default function Hero() {
                       loading="lazy"
                       className="w-5 h-5"
                     />
+                  ) : socialLink.icon && socialLink.icon.startsWith('/') ? (
+                    <img
+                      src={socialLink.icon}
+                      alt={socialLink.label}
+                      loading="lazy"
+                      className="w-5 h-5"
+                    />
                   ) : (
                     getIcon(socialLink.icon ?? "")
                   )}
