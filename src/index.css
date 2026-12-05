@@ -8,7 +8,8 @@
 
 body,
 html {
-  overscroll-behavior: none;
+  /* keep vertical overscroll contained but allow horizontal swipe back/forward */
+  overscroll-behavior-y: none;
   scroll-behavior: smooth;
   background: #000000;
   color: #e0e0e0;

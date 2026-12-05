@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Download, Linkedin, Github } from "lucide-react";
+import { Mail, Download, Linkedin, Github, Terminal } from "lucide-react";
 import Divider from "./divider";
 import ContactForm from "./contactForm";
 import { heroData } from "../data/heroData";
@@ -9,6 +9,7 @@ const iconMap: Record<string, React.ReactNode> = {
   Download: <Download className="w-4 h-4" />,
   Linkedin: <Linkedin className="w-5 h-5" />,
   Github: <Github className="w-5 h-5" />,
+  Terminal: <Terminal className="w-4 h-4" />,
 };
 
 export default function Hero() {
@@ -144,7 +145,7 @@ export default function Hero() {
                       className="w-5 h-5"
                     />
                   ) : (
-                    getIcon(socialLink.icon)
+                    getIcon(socialLink.icon ?? "")
                   )}
                 </a>
               ))}

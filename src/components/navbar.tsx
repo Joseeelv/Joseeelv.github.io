@@ -1,20 +1,17 @@
 import { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { Terminal, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
-  const [activeSection, setActiveSection] = useState("hero");
+  const [scrolledSection, setScrolledSection] = useState("hero");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
+  const isBlog = location.pathname.startsWith("/blog");
+  const activeSection = isBlog ? "blog" : scrolledSection;
 
   useEffect(() => {
-    if (location.pathname.startsWith("/blog")) {
-      setActiveSection("blog");
-      return;
-    }
-
-    setActiveSection("hero");
+    if (isBlog) return;
 
     const handleScroll = () => {
       const sections = [
@@ -31,15 +28,19 @@ export default function Navbar() {
         if (element) {
           const rect = element.getBoundingClientRect();
           if (rect.top <= 100) {
-            setActiveSection(section);
+            setScrolledSection(section);
           }
         }
       }
     };
 
+    const frame = requestAnimationFrame(handleScroll);
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [location.pathname]);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, [isBlog]);
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
